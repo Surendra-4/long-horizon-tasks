@@ -1,0 +1,4 @@
+warehouse,name,freight_zone
+ATL,Atlanta,local
+DEN,Denver,regional
+PDX,Portland,import

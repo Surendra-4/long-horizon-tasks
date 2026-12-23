@@ -1,0 +1,61 @@
+{
+  "meters": [
+    "api",
+    "storage",
+    "egress"
+  ],
+  "plans": {
+    "starter": {
+      "base_fee_cents": 1900,
+      "included_units": {
+        "api": 20000,
+        "storage": 4000,
+        "egress": 10000
+      },
+      "rate_cents_per_1000_units": {
+        "api": 300,
+        "storage": 900,
+        "egress": 500
+      }
+    },
+    "team": {
+      "base_fee_cents": 9900,
+      "included_units": {
+        "api": 40000,
+        "storage": 9000,
+        "egress": 25000
+      },
+      "rate_cents_per_1000_units": {
+        "api": 250,
+        "storage": 800,
+        "egress": 400
+      }
+    },
+    "business": {
+      "base_fee_cents": 39900,
+      "included_units": {
+        "api": 70000,
+        "storage": 16000,
+        "egress": 50000
+      },
+      "rate_cents_per_1000_units": {
+        "api": 200,
+        "storage": 600,
+        "egress": 300
+      }
+    },
+    "enterprise": {
+      "base_fee_cents": 149900,
+      "included_units": {
+        "api": 150000,
+        "storage": 35000,
+        "egress": 120000
+      },
+      "rate_cents_per_1000_units": {
+        "api": 150,
+        "storage": 500,
+        "egress": 250
+      }
+    }
+  }
+}

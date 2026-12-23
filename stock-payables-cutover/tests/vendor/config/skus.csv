@@ -1,0 +1,65 @@
+sku,description,family,standard_cost_cents,pack_size,min_order_qty,lead_time_days,shelf_life_days,supplier
+AD1031,Epoxy 1kg pack of 6,Adhesives,3218,1,30,2,21,S214
+AD2081,Epoxy 250ml,Adhesives,2930,24,48,7,45,S386
+AD4496,Silicone sealant 400g pack of 6,Adhesives,452,25,25,14,30,S214
+AD6863,Silicone sealant 250ml,Adhesives,7382,12,75,5,45,S386
+AD8174,Grease cartridge 1kg pack of 6,Adhesives,2038,6,18,7,45,S214
+AD9110,Threadlocker 1kg pack of 6,Adhesives,1591,50,100,2,45,S386
+BR1604,Ball bearing 6204,Bearings,1794,25,100,10,0,S127
+BR2670,Ball bearing 6206 shielded,Bearings,15063,12,75,2,0,S451
+BR3752,Roller bearing 6304 shielded,Bearings,11482,24,100,10,0,S533
+BR4569,Pillow block 6304,Bearings,5931,1,40,3,0,S127
+BR5113,Bushing 6308 shielded,Bearings,5032,6,20,2,0,S451
+BR6355,Pillow block 6304 shielded,Bearings,3142,50,50,10,0,S533
+BR7710,Pillow block 6204 shielded,Bearings,2076,10,75,7,0,S127
+BR9207,Roller bearing 6204 shielded,Bearings,8967,1,40,2,0,S451
+BR9511,Pillow block 6200 shielded,Bearings,5054,25,50,3,0,S533
+EL1329,Proximity sensor 10A DIN rail,Electrical,17000,25,25,2,0,S162
+EL2314,Proximity sensor 25A,Electrical,1637,1,20,14,0,S348
+EL3274,Proximity sensor 32A DIN rail,Electrical,6514,12,12,2,0,S709
+EL3968,Contactor 25A DIN rail,Electrical,8949,6,100,7,0,S162
+EL4925,Cable gland 16A DIN rail,Electrical,8107,10,10,2,0,S348
+EL6218,Terminal block 6A 24V,Electrical,11569,50,200,2,0,S709
+EL6818,Contactor 32A 230V,Electrical,12327,12,12,5,0,S162
+EL8213,Contactor 25A 230V,Electrical,2870,6,50,5,0,S348
+EL8750,Cable gland 32A 24V,Electrical,17346,25,125,7,0,S709
+EL9273,Cable gland 32A 230V,Electrical,11186,25,25,3,0,S162
+FA1475,Threaded rod M5 stainless,Fasteners,508,24,24,5,0,S275
+FA2562,Rivet M12 zinc,Fasteners,255,6,30,2,0,S402
+FA2950,Threaded rod M4 zinc,Fasteners,1472,6,50,5,0,S618
+FA3688,Flat washer M6,Fasteners,714,25,100,3,0,S275
+FA4902,Socket screw M5 box of 100,Fasteners,1176,24,30,2,0,S402
+FA5700,Hex bolt M12 zinc,Fasteners,1531,25,100,7,0,S618
+FA6536,Rivet M10 stainless,Fasteners,593,24,50,7,0,S275
+FA7550,Flat washer M8,Fasteners,789,10,40,2,0,S402
+FA8530,Lock nut M5 box of 100,Fasteners,543,50,20,10,0,S618
+FA9331,Rivet M4 box of 100,Fasteners,238,1,1,7,0,S275
+HY2308,Check valve 1/4in,Hydraulics,6296,6,30,10,0,S139
+HY2897,Hose assembly 1/4in,Hydraulics,13349,25,25,10,0,S587
+HY4284,Quick coupler 1/4in brass,Hydraulics,4530,1,30,14,0,S139
+HY6029,Cylinder seal kit 1in,Hydraulics,36611,6,40,2,0,S587
+HY6690,Quick coupler 3/8in brass,Hydraulics,2404,10,50,2,0,S139
+HY7692,Pressure gauge 1in brass,Hydraulics,17457,10,50,5,0,S587
+HY8982,Hose assembly 1/2in,Hydraulics,18316,24,24,2,0,S139
+PK1060,Stretch film pallet roll of 4,Packaging,3885,10,50,7,60,S241
+PK2294,Bubble wrap large,Packaging,2201,12,12,3,60,S466
+PK3314,Stretch film medium roll of 4,Packaging,2366,12,12,7,60,S690
+PK3703,Bubble wrap pallet bundle of 25,Packaging,2391,1,2,5,60,S241
+PK4697,Strapping small bundle of 25,Packaging,1444,10,10,3,60,S466
+PK6093,Stretch film small bundle of 25,Packaging,1465,25,100,3,45,S690
+PK7510,Corner board small roll of 4,Packaging,650,50,30,14,60,S241
+PK8773,Packing tape large roll of 4,Packaging,2026,10,10,3,60,S466
+PK9644,Packing tape pallet bundle of 25,Packaging,1158,1,50,3,60,S690
+SF1585,Gloves S,Safety,3782,50,250,3,30,S305
+SF2392,Respirator filter L,Safety,2843,12,30,2,60,S524
+SF3108,Safety glasses L pack of 10,Safety,4035,12,12,2,60,S751
+SF4383,Ear plugs M,Safety,308,25,30,7,30,S305
+SF5592,Hard hat XL pack of 10,Safety,2066,24,30,14,30,S524
+SF5997,Hard hat M case of 50,Safety,3430,25,100,3,60,S751
+SF7692,Safety glasses S case of 50,Safety,1469,24,20,10,30,S305
+SF9825,Hi-vis vest L,Safety,1508,25,25,3,30,S524
+TL1284,Hole saw 20mm carbide,Tools,4484,10,10,3,0,S618
+PK4417,Stretch film 500mm roll,Packaging,1873,6,12,5,0,S823
+FS3308,Anchor bolt M12 box of 25,Fasteners,2645,1,10,4,0,S846
+EL8826,Junction box IP66,Electrical,3190,4,8,6,0,S872
+HY6075,Hose fitting 3/8in,Hydraulics,1207,10,20,5,0,S894

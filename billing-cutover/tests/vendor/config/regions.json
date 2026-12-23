@@ -1,0 +1,22 @@
+{
+  "regions": {
+    "apac": {
+      "tax_bp": 1025
+    },
+    "eu-central": {
+      "tax_bp": 1925
+    },
+    "eu-west": {
+      "tax_bp": 2000
+    },
+    "latam": {
+      "tax_bp": 1675
+    },
+    "us-east": {
+      "tax_bp": 0
+    },
+    "us-west": {
+      "tax_bp": 725
+    }
+  }
+}

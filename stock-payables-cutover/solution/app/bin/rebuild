@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+"""Rebuild the stock reports from the delivered feed files."""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+
+from stockrep.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    sys.exit(main(default_config=os.path.join(os.path.dirname(HERE), "config")))

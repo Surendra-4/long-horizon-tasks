@@ -1,0 +1,183 @@
+{
+  "mode": "vendor_batch",
+  "reports": [
+    "daily_usage.csv",
+    "account_activity.csv",
+    "rated_usage.csv",
+    "usage_alerts.csv",
+    "invoices.csv",
+    "top_accounts.csv",
+    "payment_allocations.csv",
+    "receivables.csv",
+    "dunning.csv",
+    "late_fees.csv",
+    "account_status.csv",
+    "loyalty.csv"
+  ],
+  "cpu_sec": 60,
+  "wall_sec": 180,
+  "app_cap_bytes": 1000000,
+  "sequences": [
+    {
+      "name": "rating_edges",
+      "profile": "edges",
+      "seed": 3101,
+      "start": "2026-09-20",
+      "days": 62,
+      "compare": [
+        13,
+        14,
+        28,
+        29,
+        45,
+        61
+      ]
+    },
+    {
+      "name": "leap_february",
+      "profile": "edges",
+      "seed": 3202,
+      "start": "2028-01-20",
+      "days": 75,
+      "compare": [
+        15,
+        29,
+        36,
+        37,
+        40,
+        44,
+        74
+      ]
+    },
+    {
+      "name": "year_end",
+      "profile": "edges_noisy",
+      "seed": 3303,
+      "start": "2026-11-25",
+      "days": 100,
+      "compare": [
+        9,
+        31,
+        36,
+        37,
+        40,
+        41,
+        71,
+        99
+      ]
+    },
+    {
+      "name": "payment_windows",
+      "profile": "edges",
+      "seed": 3404,
+      "start": "2027-03-28",
+      "days": 130,
+      "compare": [
+        8,
+        21,
+        22,
+        58,
+        68,
+        81,
+        82,
+        83,
+        84,
+        125,
+        126,
+        129
+      ]
+    },
+    {
+      "name": "arrears",
+      "profile": "edges",
+      "seed": 3505,
+      "start": "2026-05-28",
+      "days": 240,
+      "compare": [
+        22,
+        38,
+        39,
+        49,
+        50,
+        89,
+        129,
+        142,
+        143,
+        144,
+        145,
+        160,
+        169,
+        190,
+        199
+      ]
+    },
+    {
+      "name": "noisy_feed",
+      "profile": "edges_noisy",
+      "seed": 3606,
+      "start": "2027-06-27",
+      "days": 220,
+      "compare": [
+        7,
+        29,
+        64,
+        65,
+        68,
+        115,
+        149,
+        160,
+        169
+      ]
+    },
+    {
+      "name": "loyalty_run",
+      "profile": "edges",
+      "seed": 3707,
+      "start": "2026-12-29",
+      "days": 260,
+      "compare": [
+        37,
+        86,
+        126,
+        157,
+        166,
+        175,
+        176,
+        187,
+        196,
+        218,
+        259
+      ]
+    },
+    {
+      "name": "long_haul",
+      "profile": "edges",
+      "seed": 3808,
+      "start": "2026-01-29",
+      "days": 400,
+      "compare": [
+        34,
+        86,
+        152,
+        156,
+        165,
+        184,
+        187,
+        196,
+        231,
+        232,
+        233,
+        234,
+        249,
+        336,
+        371,
+        399
+      ]
+    }
+  ],
+  "mem_mb": 2048,
+  "deadline_sec": 16020,
+  "vendor_cpu_sec_per_day": 5.0,
+  "ship_reports": true,
+  "vendor_own_account": true
+}

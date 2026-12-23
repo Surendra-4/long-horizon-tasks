@@ -1,0 +1,213 @@
+{
+  "mode": "vendor_batch",
+  "reports": [
+    "lot_ledger.csv",
+    "on_hand.csv",
+    "valuation.csv",
+    "daily_cogs.csv",
+    "supplier_statements.csv",
+    "top_suppliers.csv",
+    "payment_allocations.csv",
+    "payables.csv",
+    "reminders.csv",
+    "late_charges.csv",
+    "supplier_status.csv"
+  ],
+  "cpu_sec": 60,
+  "wall_sec": 180,
+  "mem_mb": 2048,
+  "app_cap_bytes": 1000000,
+  "lookahead_days": 3,
+  "sequences": [
+    {
+      "name": "late_only",
+      "profile": {
+        "base": "late_only",
+        "scale": 75
+      },
+      "seed": 31170817,
+      "start": "2026-08-17",
+      "days": 100,
+      "compare": [
+        59,
+        73,
+        79,
+        80,
+        82,
+        99
+      ]
+    },
+    {
+      "name": "dups_repeats",
+      "profile": {
+        "base": "dups_repeats",
+        "scale": 55
+      },
+      "seed": 42311019,
+      "start": "2026-10-19",
+      "days": 120,
+      "compare": [
+        77,
+        78,
+        80,
+        87,
+        88,
+        106,
+        119
+      ]
+    },
+    {
+      "name": "versions",
+      "profile": {
+        "base": "versions",
+        "scale": 50
+      },
+      "seed": 53431214,
+      "start": "2026-12-14",
+      "days": 150,
+      "compare": [
+        80,
+        81,
+        83,
+        109,
+        121,
+        122,
+        125,
+        149
+      ]
+    },
+    {
+      "name": "cancels",
+      "profile": {
+        "base": "cancels",
+        "scale": 53
+      },
+      "seed": 64590208,
+      "start": "2027-02-08",
+      "days": 150,
+      "compare": [
+        85,
+        86,
+        88,
+        100,
+        101,
+        102,
+        114,
+        149
+      ]
+    },
+    {
+      "name": "quiet_boundary",
+      "profile": {
+        "base": "quiet_boundary",
+        "scale": 65
+      },
+      "seed": 75731109,
+      "start": "2026-11-09",
+      "days": 180,
+      "compare": [
+        115,
+        116,
+        126,
+        128,
+        132,
+        133,
+        134,
+        140,
+        141,
+        177,
+        179
+      ]
+    },
+    {
+      "name": "mixed",
+      "profile": {
+        "base": "mixed",
+        "scale": 42
+      },
+      "seed": 86890315,
+      "start": "2027-03-15",
+      "days": 240,
+      "compare": [
+        81,
+        82,
+        84,
+        110,
+        157,
+        158,
+        173,
+        174,
+        183,
+        184,
+        186,
+        204,
+        239
+      ]
+    },
+    {
+      "name": "soak",
+      "profile": {
+        "base": "soak",
+        "scale": 58
+      },
+      "seed": 97990901,
+      "start": "2026-09-01",
+      "days": 260,
+      "compare": [
+        94,
+        95,
+        97,
+        123,
+        166,
+        170,
+        171,
+        172,
+        185,
+        200,
+        201,
+        215,
+        216,
+        259
+      ]
+    },
+    {
+      "name": "long",
+      "profile": {
+        "base": "soak",
+        "scale": 58
+      },
+      "seed": 19080504,
+      "start": "2026-05-04",
+      "days": 400,
+      "compare": [
+        95,
+        121,
+        199,
+        200,
+        214,
+        215,
+        218,
+        220,
+        221,
+        225,
+        229,
+        230,
+        231,
+        259,
+        260,
+        336,
+        345,
+        346,
+        360,
+        361,
+        364,
+        365,
+        399
+      ]
+    }
+  ],
+  "deadline_sec": 17100,
+  "vendor_cpu_sec_per_day": 5.0,
+  "ship_reports": true,
+  "vendor_own_account": true
+}

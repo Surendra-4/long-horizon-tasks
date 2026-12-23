@@ -1,0 +1,211 @@
+{
+  "mode": "vendor_batch",
+  "reports": [
+    "occupancy.csv",
+    "rent_roll.csv",
+    "tenant_statements.csv",
+    "top_tenants.csv",
+    "payment_allocations.csv",
+    "tenant_balances.csv",
+    "collections.csv",
+    "late_fees.csv",
+    "overlock_status.csv"
+  ],
+  "cpu_sec": 60,
+  "wall_sec": 180,
+  "mem_mb": 2048,
+  "app_cap_bytes": 1000000,
+  "lookahead_days": 3,
+  "sequences": [
+    {
+      "name": "late_only",
+      "profile": {
+        "base": "late_only",
+        "scale": 100
+      },
+      "seed": 51170923,
+      "start": "2026-09-23",
+      "days": 100,
+      "compare": [
+        20,
+        21,
+        59,
+        61,
+        70,
+        77,
+        94,
+        99
+      ]
+    },
+    {
+      "name": "dups_repeats",
+      "profile": {
+        "base": "dups_repeats",
+        "scale": 100
+      },
+      "seed": 52311106,
+      "start": "2026-11-06",
+      "days": 120,
+      "compare": [
+        64,
+        78,
+        79,
+        81,
+        92,
+        93,
+        107,
+        108,
+        119
+      ]
+    },
+    {
+      "name": "versions",
+      "profile": {
+        "base": "versions",
+        "scale": 100
+      },
+      "seed": 53431129,
+      "start": "2027-01-29",
+      "days": 150,
+      "compare": [
+        95,
+        97,
+        98,
+        100,
+        101,
+        117,
+        129,
+        149
+      ]
+    },
+    {
+      "name": "cancels",
+      "profile": {
+        "base": "cancels",
+        "scale": 100
+      },
+      "seed": 54590317,
+      "start": "2027-03-17",
+      "days": 150,
+      "compare": [
+        53,
+        70,
+        81,
+        82,
+        100,
+        111,
+        112,
+        115,
+        143,
+        149
+      ]
+    },
+    {
+      "name": "quiet_boundary",
+      "profile": {
+        "base": "quiet_boundary",
+        "scale": 100
+      },
+      "seed": 55731218,
+      "start": "2026-12-18",
+      "days": 180,
+      "compare": [
+        109,
+        112,
+        129,
+        135,
+        136,
+        140,
+        170,
+        171,
+        179
+      ]
+    },
+    {
+      "name": "mixed",
+      "profile": {
+        "base": "mixed",
+        "scale": 100
+      },
+      "seed": 56890421,
+      "start": "2027-04-21",
+      "days": 240,
+      "compare": [
+        79,
+        96,
+        135,
+        137,
+        138,
+        164,
+        165,
+        199,
+        200,
+        203,
+        230,
+        239
+      ]
+    },
+    {
+      "name": "soak",
+      "profile": {
+        "base": "soak",
+        "scale": 100
+      },
+      "seed": 57990808,
+      "start": "2026-08-08",
+      "days": 260,
+      "compare": [
+        123,
+        140,
+        148,
+        150,
+        151,
+        177,
+        178,
+        210,
+        211,
+        214,
+        241,
+        242,
+        259
+      ]
+    },
+    {
+      "name": "long",
+      "profile": {
+        "base": "soak",
+        "scale": 100
+      },
+      "seed": 58080602,
+      "start": "2026-06-02",
+      "days": 400,
+      "compare": [
+        68,
+        85,
+        96,
+        97,
+        208,
+        213,
+        214,
+        215,
+        217,
+        218,
+        244,
+        245,
+        338,
+        339,
+        342,
+        345,
+        346,
+        353,
+        354,
+        355,
+        399
+      ]
+    }
+  ],
+  "deadline_sec": 17100,
+  "vendor_cpu_sec_per_day": 5.0,
+  "ship_reports": true,
+  "vendor_own_account": true
+}

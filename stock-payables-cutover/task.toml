@@ -1,0 +1,29 @@
+version = "1.0"
+
+[task]
+name = "surendra/stock-payables-cutover"
+
+[metadata]
+author_name = "Sai Surendra Patthigulla"
+author_email = ""
+difficulty = "hard"
+category = "data-engineering"
+tags = ["python", "batch-pipeline", "inventory", "legacy-migration", "closed-source", "parallel-run"]
+reward_type = "binary"
+
+[verifier]
+timeout_sec = 17580.0
+user = "root"
+
+[agent]
+timeout_sec = 10800.0
+user = "agent"
+
+[environment]
+build_timeout_sec = 1800.0
+network_mode = "allowlist"
+allowed_hosts = ["api.anthropic.com"]
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+

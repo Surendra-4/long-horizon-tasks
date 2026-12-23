@@ -1,0 +1,49 @@
+"""Calendar helpers. Days are proleptic ordinals, months are YYYY-MM strings."""
+import calendar
+import datetime
+
+_ordinals = {}
+
+
+def ordinal(text):
+    value = _ordinals.get(text)
+    if value is None:
+        value = _ordinals[text] = datetime.date.fromisoformat(text).toordinal()
+    return value
+
+
+def iso(day):
+    return datetime.date.fromordinal(day).isoformat()
+
+
+def is_date(text):
+    try:
+        datetime.date.fromisoformat(text)
+    except ValueError:
+        return False
+    return len(text) == 10
+
+
+def month_of(day):
+    return iso(day)[:7]
+
+
+def month_start(month):
+    return ordinal(month + "-01")
+
+
+def month_days(month):
+    return calendar.monthrange(int(month[:4]), int(month[5:7]))[1]
+
+
+def month_end(month):
+    return month_start(month) + month_days(month) - 1
+
+
+def shift_month(month, count):
+    index = int(month[:4]) * 12 + int(month[5:7]) - 1 + count
+    return "%04d-%02d" % (index // 12, index % 12 + 1)
+
+
+def months_between(first, second):
+    return (int(second[:4]) - int(first[:4])) * 12 + int(second[5:7]) - int(first[5:7])
